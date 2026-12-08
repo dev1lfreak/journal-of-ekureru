@@ -3,88 +3,14 @@
 
 @import "{{ site.theme }}";
 
-@media screen and (min-width: 1024px) {
-  body div.shell {
+@media screen and (min-width: 800px) {
+  div.shell {
     width: calc(100% - 48px);
     max-width: 1120px;
   }
 
-  body header {
-    max-width: 90%;
-  }
-
-  body section#main_content {
+  section#main_content {
     padding-right: 56px;
     padding-left: 56px;
-  }
-
-  body footer {
-    max-width: 80%;
-  }
-
-  body span.banner-fix {
-    width: 100%;
-    background-size: 100% auto;
-  }
-}
-
-@media screen and (min-width: 641px) and (max-width: 1023px) {
-  body div.shell {
-    width: calc(100% - 32px);
-  }
-
-  body header,
-  body footer {
-    max-width: 90%;
-  }
-
-  body section#main_content {
-    padding-right: 32px;
-    padding-left: 32px;
-  }
-
-  body span.banner-fix {
-    width: 100%;
-  }
-}
-
-@media screen and (max-width: 640px) {
-  html body {
-    font-size: 16px;
-    line-height: 1.5;
-  }
-
-  body div.shell {
-    width: calc(100% - 24px);
-  }
-
-  body header,
-  body footer {
-    max-width: 100%;
-  }
-
-  body section#main_content {
-    padding: 20px 16px 0;
-  }
-
-  body div#no-downloads {
-    width: 100%;
-    box-sizing: border-box;
-    background-size: 100% 100%;
-  }
-
-  body div#no-downloads span.inner {
-    width: 100%;
-    background-size: 100% 100%;
-  }
-
-  body span.banner-fix {
-    width: 100%;
-    background-size: 100% auto;
-  }
-
-  body img {
-    max-width: 100%;
-    height: auto;
   }
 }
